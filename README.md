@@ -1,9 +1,10 @@
 # 铁板神数里的 12,000 个号码
 
-**作者　xr1024-hub**　·　第四版　·　[打开交互版][reader]　·　[署名、AI 参与说明与授权](#署名与授权)
+**作者　xr1024-hub**　·　第四版　·　[打开交互版][reader]　·　[署名、AI 参与说明与授权](#署名与授权)　·　[DOI][archive]
 
 [reader]: https://xr1024-hub.github.io/tieban-research/
 [issues]: https://github.com/xr1024-hub/tieban-research/issues
+[archive]: https://doi.org/10.5281/zenodo.25652970
 
 **一万二千条批文，他为什么偏偏翻到这一条？**
 
@@ -519,7 +520,7 @@ python3 experiments/verify.py --quote "暖日融融，流光迅速。"
 
 [《非商业研究与分享许可》全文](LICENSE.md)
 
-**建议引用**　xr1024-hub．《铁板神数里的 12,000 个号码》．第四版，2026 年 12 月 26 日。https://github.com/xr1024-hub/tieban-research
+**建议引用**　xr1024-hub．《铁板神数里的 12,000 个号码》．第四版，2026 年 12 月 26 日。https://doi.org/10.5281/zenodo.25652970
 
 [下载引用信息](CITATION.cff) · [交流与勘误][issues]
 
