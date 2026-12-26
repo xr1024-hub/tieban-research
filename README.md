@@ -1,8 +1,11 @@
 # 铁板神数里的 12,000 个号码
 
-**作者　xr1024-hub**　·　第四版　·　[打开交互版][reader]　·　[署名、AI 参与说明与授权](#署名与授权)　·　[DOI][archive]
+[![打开在线交互版，查父母生肖、转动生肖盘、检索出处](assets/reader.svg)][reader]
+
+**作者 xr1024-hub** · 第四版 · [在线试一题 ↗][puzzle] · [署名、AI 参与说明与授权](#署名与授权) · [DOI][archive]
 
 [reader]: https://xr1024-hub.github.io/tieban-research/
+[puzzle]: https://xr1024-hub.github.io/tieban-research/#先猜一个号码
 [issues]: https://github.com/xr1024-hub/tieban-research/issues
 [archive]: https://doi.org/10.5281/zenodo.25652970
 

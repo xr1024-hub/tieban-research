@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" role="img" aria-labelledby="title desc">
+  <title id="title">打开在线交互版</title>
+  <desc id="desc">十二生肖盘指向第一题里父亲的生肖，牛。点击进入《铁板神数里的 12,000 个号码》交互读本。</desc>
+  <defs>
+    <linearGradient id="jade" x2="1" y2=".32">
+      <stop stop-color="#124844"/><stop offset=".55" stop-color="#175a55"/><stop offset="1" stop-color="#103c3a"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="840" height="128" rx="9"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" font-family="Source Han Serif SC, Noto Serif CJK SC, Songti SC, STSong, SimSun, serif">
+    <rect width="840" height="128" fill="url(#jade)"/>
+    <g transform="translate(34 30)">
+      <rect width="66" height="68" rx="5" fill="#ae472b"/>
+      <rect x="4" y="4" width="58" height="60" rx="2" fill="none" stroke="#ffedcf" stroke-width="1.6"/>
+      <text x="33" y="49" font-size="46" text-anchor="middle" font-family="STKaiti, KaiTi, Kaiti SC, DFKai-SB, serif" fill="#fff3db">數</text>
+    </g>
+    <text x="124" y="79" font-size="42" font-weight="700" letter-spacing="2" fill="#fcfaf5">打开在线交互版</text>
+    <path d="M456 64h42m-16-16 16 16-16 16" fill="none" stroke="#f4d496" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <g transform="translate(682 156)" fill="none" stroke="#e5cb92" text-anchor="middle">
+      <circle r="177" stroke-opacity=".34"/><circle r="171" stroke-opacity=".65"/>
+      <circle r="152" stroke-opacity=".53"/><circle r="147" stroke-opacity=".74"/>
+      <path d="M-160.01 -25.34L-165.93 -26.28M-158.46 -33.68L-164.33 -34.93M-149.72 -40.12L-162.28 -43.48M-154.07 -50.06L-159.78 -51.91M-151.24 -58.06L-156.84 -60.21M-147.99 -65.89L-153.48 -68.33M-144.34 -73.55L-149.69 -76.27M-134.23 -77.5L-145.49 -84M-135.86 -88.23L-140.9 -91.5M-131.06 -95.22L-135.91 -98.75M-125.9 -101.95L-130.56 -105.73M-120.39 -108.4L-124.85 -112.41M-109.6 -109.6L-118.79 -118.79M-108.4 -120.39L-112.41 -124.85M-101.95 -125.9L-105.73 -130.56M-95.22 -131.06L-98.75 -135.91M-88.23 -135.86L-91.5 -140.9M-77.5 -134.23L-84 -145.49M-73.55 -144.34L-76.27 -149.69M-65.89 -147.99L-68.33 -153.48M-58.06 -151.24L-60.21 -156.84M-50.06 -154.07L-51.91 -159.78M-40.12 -149.72L-43.48 -162.28M-33.68 -158.46L-34.93 -164.33M-25.34 -160.01L-26.28 -165.93M-16.93 -161.11L-17.56 -167.08M-8.48 -161.78L-8.79 -167.77M0 -155L0 -168M8.48 -161.78L8.79 -167.77M16.93 -161.11L17.56 -167.08M25.34 -160.01L26.28 -165.93M33.68 -158.46L34.93 -164.33M40.12 -149.72L43.48 -162.28M50.06 -154.07L51.91 -159.78M58.06 -151.24L60.21 -156.84M65.89 -147.99L68.33 -153.48M73.55 -144.34L76.27 -149.69M77.5 -134.23L84 -145.49M88.23 -135.86L91.5 -140.9M95.22 -131.06L98.75 -135.91M101.95 -125.9L105.73 -130.56M108.4 -120.39L112.41 -124.85M109.6 -109.6L118.79 -118.79M120.39 -108.4L124.85 -112.41M125.9 -101.95L130.56 -105.73M131.06 -95.22L135.91 -98.75M135.86 -88.23L140.9 -91.5M134.23 -77.5L145.49 -84M144.34 -73.55L149.69 -76.27M147.99 -65.89L153.48 -68.33M151.24 -58.06L156.84 -60.21M154.07 -50.06L159.78 -51.91M149.72 -40.12L162.28 -43.48M158.46 -33.68L164.33 -34.93M160.01 -25.34L165.93 -26.28" stroke-opacity=".7" stroke-width="1.3"/>
+      <path d="M27.18 -101.42L38.05 -141.99A147 147 0 0 1 103.94 -103.94L74.25 -74.25A105 105 0 0 0 27.18 -101.42Z" fill="#ebcf92" stroke="none"/>
+      <circle r="105" stroke-opacity=".66"/><circle r="74" stroke-opacity=".63"/><circle r="69" stroke-opacity=".48"/>
+      <path d="M-71.48 -19.15L-141.99 -38.05M-52.33 -52.33L-103.94 -103.94M-19.15 -71.48L-38.05 -141.99M19.15 -71.48L38.05 -141.99M52.33 -52.33L103.94 -103.94M71.48 -19.15L141.99 -38.05" stroke-opacity=".58"/>
+      <path d="M-37.24 -21.5L-59.76 -34.5M-30.41 -30.41L-48.79 -48.79M-21.5 -37.24L-34.5 -59.76M-11.13 -41.53L-17.86 -66.65M0 -43L0 -69M11.13 -41.53L17.86 -66.65M21.5 -37.24L34.5 -59.76M30.41 -30.41L48.79 -48.79M37.24 -21.5L59.76 -34.5" stroke-opacity=".32"/>
+      <path d="M-38.64 -10.35L-55.43 -32L-28.28 -28.28M-28.28 -28.28L-32 -55.43L-10.35 -38.64M-10.35 -38.64L0 -64L10.35 -38.64M10.35 -38.64L32 -55.43L28.28 -28.28M28.28 -28.28L55.43 -32L38.64 -10.35" stroke-opacity=".6"/>
+      <path d="M0 0L13.62 -35.48L34 -58.89L23.91 -29.53Z" fill="#da7650" stroke="#fae2af" stroke-width="1.2"/>
+      <g stroke="none" fill="#f5e4bb">
+        <text transform="rotate(-60)" y="-117" font-size="25">狗</text>
+        <text transform="rotate(-30)" y="-117" font-size="25">猪</text>
+        <text transform="rotate(0)" y="-117" font-size="25">鼠</text>
+        <text transform="rotate(30)" y="-117" font-size="25" font-weight="700" fill="#103c3a">牛</text>
+        <text transform="rotate(60)" y="-117" font-size="25">虎</text>
+        <text transform="rotate(-60)" y="-83" font-size="18">戌</text>
+        <text transform="rotate(-30)" y="-83" font-size="18">亥</text>
+        <text transform="rotate(0)" y="-83" font-size="18">子</text>
+        <text transform="rotate(30)" y="-83" font-size="18" fill="#fcfaf5">丑</text>
+        <text transform="rotate(60)" y="-83" font-size="18">寅</text>
+      </g>
+    </g>
+  </g>
+</svg>
