@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" role="img" aria-labelledby="title">
+<title id="title">地水师 之 火雷噬嗑</title>
+<rect width="720" height="270" rx="8" fill="#f6f3eb"/>
+<path d="M329 102 H391 M378 90 L391 102 L378 114" fill="none" stroke="#9c462e" stroke-width="3"/>
+<path d="M104 172h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M104 144h176" stroke="#183d39" stroke-width="15"/>
+<path d="M104 116h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M104 88h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M104 60h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M104 32h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M440 172h176" stroke="#183d39" stroke-width="15"/>
+<path d="M440 144h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M440 116h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M440 88h176" stroke="#183d39" stroke-width="15"/>
+<path d="M440 60h76m24 0h76" stroke="#183d39" stroke-width="15"/>
+<path d="M440 32h176" stroke="#183d39" stroke-width="15"/>
+<text x="192" y="239" fill="#163c39" font-family="Songti SC,SimSun,Noto Serif CJK SC,serif" font-weight="600" font-size="31" letter-spacing="5" text-anchor="middle">地水师</text>
+<text x="528" y="239" fill="#163c39" font-family="Songti SC,SimSun,Noto Serif CJK SC,serif" font-weight="600" font-size="31" letter-spacing="5" text-anchor="middle">火雷噬嗑</text>
+</svg>

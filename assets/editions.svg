@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="568" viewBox="0 0 836 568" role="img" aria-labelledby="title desc">
+<title id="title">父母生肖表的异文分布</title><desc id="desc">行看父，列看母。甲库全合。乙有二十五格不同，丙有六格。两者只在父蛇母猪处重合。</desc>
+<rect width="836" height="568" rx="10" fill="#f6f3eb"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#173c39">
+<text x="295" y="39" fill="#465f5b" font-size="22" text-anchor="middle" font-weight="500">母 亲 属 相</text>
+<text x="106" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">鼠</text>
+<text x="64" y="125" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">鼠</text>
+<text x="141" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">牛</text>
+<text x="64" y="161" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">牛</text>
+<text x="176" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">虎</text>
+<text x="64" y="197" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">虎</text>
+<text x="211" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">兔</text>
+<text x="64" y="233" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">兔</text>
+<text x="246" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">龙</text>
+<text x="64" y="269" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">龙</text>
+<text x="281" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">蛇</text>
+<text x="64" y="305" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">蛇</text>
+<text x="316" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">马</text>
+<text x="64" y="341" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">马</text>
+<text x="351" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">羊</text>
+<text x="64" y="377" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">羊</text>
+<text x="386" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">猴</text>
+<text x="64" y="413" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">猴</text>
+<text x="421" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">鸡</text>
+<text x="64" y="449" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">鸡</text>
+<text x="456" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">狗</text>
+<text x="64" y="485" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">狗</text>
+<text x="491" y="83" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">猪</text>
+<text x="64" y="521" fill="#183d39" font-size="23" text-anchor="middle" font-weight="600">猪</text>
+<text x="23" y="265" fill="#465f5b" font-size="22" text-anchor="middle" font-weight="500">父</text>
+<text x="23" y="299" fill="#465f5b" font-size="22" text-anchor="middle" font-weight="500">亲</text>
+<text x="23" y="333" fill="#465f5b" font-size="22" text-anchor="middle" font-weight="500">属</text>
+<text x="23" y="367" fill="#465f5b" font-size="22" text-anchor="middle" font-weight="500">相</text>
+<path d="M84 96 L514 96" stroke="#cfcfc1" stroke-width="1.2" fill="none"/>
+<path d="M84 96 L84 534" stroke="#cfcfc1" stroke-width="1.2" fill="none"/>
+<path d="M539 36 L539 532" stroke="#cfcfc1" stroke-width="1.2" fill="none"/>
+<circle cx="106" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="117" r="9.5" fill="#195e57"/>
+<circle cx="246" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="117" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="117" r="4.5" fill="#bdc7bd"/>
+<rect x="477" y="103" width="28" height="28" rx="3" fill="#a34728"/>
+<circle cx="141" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="153" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="189" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="225" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="261" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="261" r="4.5" fill="#bdc7bd"/>
+<rect x="267" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="92" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="127" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="162" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="197" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="232" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="302" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="337" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="372" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="407" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="442" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="477" y="283" width="28" height="28" rx="3" fill="#a34728"/>
+<circle cx="491" cy="297" r="9.5" fill="#195e57" stroke="white" stroke-width="2"/>
+<circle cx="316" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="333" r="9.5" fill="#195e57"/>
+<circle cx="211" cy="333" r="9.5" fill="#195e57"/>
+<circle cx="246" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="333" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="369" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="405" r="9.5" fill="#195e57"/>
+<circle cx="456" cy="405" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="405" r="4.5" fill="#bdc7bd"/>
+<rect x="407" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="92" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="127" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="162" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="197" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="232" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="267" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="302" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="337" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="372" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="442" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<rect x="477" y="427" width="28" height="28" rx="3" fill="#a34728"/>
+<circle cx="456" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="477" r="9.5" fill="#195e57"/>
+<circle cx="141" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="477" r="4.5" fill="#bdc7bd"/>
+<circle cx="491" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="106" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="141" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="176" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="211" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="246" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="281" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="316" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="351" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="386" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="421" cy="513" r="4.5" fill="#bdc7bd"/>
+<circle cx="456" cy="513" r="4.5" fill="#bdc7bd"/>
+<text x="572" y="74" fill="#183d39" font-size="31" text-anchor="start" font-weight="650">同号逐格对读</text>
+<text x="572" y="112" fill="#465f5b" font-size="21" text-anchor="start" font-weight="500">甲库 144 格均相合</text>
+<rect x="574" y="156" width="28" height="28" rx="3" fill="#a34728"/>
+<text x="619" y="179" fill="#a34728" font-size="24" text-anchor="start" font-weight="650">乙库异文 25 格</text>
+<text x="572" y="217" fill="#465f5b" font-size="21" text-anchor="start" font-weight="500">两整行和一处单格</text>
+<circle cx="588" cy="279" r="9.5" fill="#195e57"/>
+<text x="619" y="288" fill="#195e57" font-size="24" text-anchor="start" font-weight="650">丙库异文 6 格</text>
+<text x="572" y="326" fill="#465f5b" font-size="21" text-anchor="start" font-weight="500">五行里散见六处</text>
+<rect x="574" y="375" width="28" height="28" rx="3" fill="#a34728"/>
+<circle cx="588" cy="389" r="9.5" fill="#195e57" stroke="white" stroke-width="2"/>
+<text x="619" y="398" fill="#183d39" font-size="24" text-anchor="start" font-weight="650">重合  1 格</text>
+<text x="572" y="436" fill="#465f5b" font-size="21" text-anchor="start" font-weight="500">父蛇母猪 · 9734</text>
+<path d="M572 470 L801 470" stroke="#cfcfc1" stroke-width="1.2" fill="none"/>
+<circle cx="587" cy="504" r="4.5" fill="#bdc7bd"/>
+<text x="609" y="512" fill="#465f5b" font-size="22" text-anchor="start" font-weight="500">三库均相合</text>
+</g></svg>

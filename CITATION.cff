@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "引用本研究时请注明作者、标题、版本与来源。"
+title: "铁板神数里的 12,000 个号码"
+version: "4.0.0"
+date-released: 2026-12-26
+authors:
+  - family-names: "xr1024-hub"
+    website: "https://github.com/xr1024-hub"
+repository-code: "https://github.com/xr1024-hub/tieban-research"
+url: "https://xr1024-hub.github.io/tieban-research/"
+license-url: "https://github.com/xr1024-hub/tieban-research/blob/main/LICENSE.md"
+preferred-citation:
+  type: report
+  title: "铁板神数里的 12,000 个号码"
+  authors:
+    - family-names: "xr1024-hub"
+  year: 2026
+  version: "4.0.0"
+  url: "https://github.com/xr1024-hub/tieban-research"

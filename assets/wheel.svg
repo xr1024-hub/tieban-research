@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="482" viewBox="0 0 836 482" role="img" aria-labelledby="title desc">
+<title id="title">把十二生肖排成一个钟面</title><desc id="desc">从狗出发，顺时针走四、八、六格，依次到虎、马、龙。三组各取一项。</desc>
+<rect width="836" height="482" rx="10" fill="#f6f3eb"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#173c39">
+<circle cx="241" cy="241" r="168" fill="none" stroke="#b8c9c0" stroke-width="1.6"/>
+<path d="M261.9 42.1 L262.6 35.1" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M282.6 45.4 L284.0 38.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M302.8 50.8 L305.0 44.1" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M322.3 58.3 L325.2 51.9" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M358.6 79.2 L362.7 73.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M374.8 92.4 L379.5 87.2" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M389.6 107.2 L394.8 102.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M402.8 123.4 L408.5 119.3" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M423.7 159.7 L430.1 156.8" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M431.2 179.2 L437.9 177.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M436.6 199.4 L443.5 198.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M439.9 220.1 L446.9 219.4" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M439.9 261.9 L446.9 262.6" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M436.6 282.6 L443.5 284.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M431.2 302.8 L437.9 305.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M423.7 322.3 L430.1 325.2" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M402.8 358.6 L408.5 362.7" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M389.6 374.8 L394.8 379.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M374.8 389.6 L379.5 394.8" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M358.6 402.8 L362.7 408.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M322.3 423.7 L325.2 430.1" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M302.8 431.2 L305.0 437.9" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M282.6 436.6 L284.0 443.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M261.9 439.9 L262.6 446.9" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M220.1 439.9 L219.4 446.9" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M199.4 436.6 L198.0 443.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M179.2 431.2 L177.0 437.9" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M159.7 423.7 L156.8 430.1" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M123.4 402.8 L119.3 408.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M107.2 389.6 L102.5 394.8" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M92.4 374.8 L87.2 379.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M79.2 358.6 L73.5 362.7" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M58.3 322.3 L51.9 325.2" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M50.8 302.8 L44.1 305.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M45.4 282.6 L38.5 284.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M42.1 261.9 L35.1 262.6" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M42.1 220.1 L35.1 219.4" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M45.4 199.4 L38.5 198.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M50.8 179.2 L44.1 177.0" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M58.3 159.7 L51.9 156.8" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M79.2 123.4 L73.5 119.3" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M92.4 107.2 L87.2 102.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M107.2 92.4 L102.5 87.2" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M123.4 79.2 L119.3 73.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M159.7 58.3 L156.8 51.9" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M179.2 50.8 L177.0 44.1" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M199.4 45.4 L198.0 38.5" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M220.1 42.1 L219.4 35.1" stroke="#b9c7c0" stroke-width="1.5" fill="none"/>
+<path d="M129.5 157.0 L351.5 157.0" stroke="#136358" stroke-width="3.2" fill="none"/>
+<path d="M338.5 150.0 L351.5 157.0" stroke="#136358" stroke-width="3.2" fill="none"/>
+<path d="M338.5 164.0 L351.5 157.0" stroke="#136358" stroke-width="3.2" fill="none"/>
+<path d="M112.5 186.4 L223.5 378.7" stroke="#2b6581" stroke-width="3.2" fill="none"/>
+<path d="M223.1 363.9 L223.5 378.7" stroke="#2b6581" stroke-width="3.2" fill="none"/>
+<path d="M210.9 370.9 L223.5 378.7" stroke="#2b6581" stroke-width="3.2" fill="none"/>
+<path d="M124.9 174.0 L356.2 307.5" stroke="#a14b2d" stroke-width="3.2" fill="none"/>
+<path d="M348.4 294.9 L356.2 307.5" stroke="#a14b2d" stroke-width="3.2" fill="none"/>
+<path d="M341.4 307.1 L356.2 307.5" stroke="#a14b2d" stroke-width="3.2" fill="none"/>
+<circle cx="241.0" cy="73.0" r="27" fill="#dfe9eb"/>
+<text x="241.0" y="82.0" fill="#2b6581" font-size="26" text-anchor="middle" font-weight="650">鼠</text>
+<circle cx="325.0" cy="95.5" r="27" fill="#f1e0d6"/>
+<text x="325.0" y="104.5" fill="#a14b2d" font-size="26" text-anchor="middle" font-weight="650">牛</text>
+<circle cx="386.5" cy="157.0" r="27" fill="#136358"/>
+<text x="386.5" y="166.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="650">虎</text>
+<circle cx="409.0" cy="241.0" r="27" fill="#dfe9eb"/>
+<text x="409.0" y="250.0" fill="#2b6581" font-size="26" text-anchor="middle" font-weight="650">兔</text>
+<circle cx="386.5" cy="325.0" r="27" fill="#a14b2d"/>
+<text x="386.5" y="334.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="650">龙</text>
+<circle cx="325.0" cy="386.5" r="27" fill="#dae9df"/>
+<text x="325.0" y="395.5" fill="#136358" font-size="26" text-anchor="middle" font-weight="650">蛇</text>
+<circle cx="241.0" cy="409.0" r="27" fill="#2b6581"/>
+<text x="241.0" y="418.0" fill="#fff" font-size="26" text-anchor="middle" font-weight="650">马</text>
+<circle cx="157.0" cy="386.5" r="27" fill="#f1e0d6"/>
+<text x="157.0" y="395.5" fill="#a14b2d" font-size="26" text-anchor="middle" font-weight="650">羊</text>
+<circle cx="95.5" cy="325.0" r="27" fill="#dae9df"/>
+<text x="95.5" y="334.0" fill="#136358" font-size="26" text-anchor="middle" font-weight="650">猴</text>
+<circle cx="73.0" cy="241.0" r="27" fill="#dfe9eb"/>
+<text x="73.0" y="250.0" fill="#2b6581" font-size="26" text-anchor="middle" font-weight="650">鸡</text>
+<circle cx="95.5" cy="157.0" r="32" fill="none" stroke="#183d39" stroke-width="2.3"/>
+<circle cx="95.5" cy="157.0" r="27" fill="#f1e0d6"/>
+<text x="95.5" y="166.0" fill="#a14b2d" font-size="26" text-anchor="middle" font-weight="650">狗</text>
+<circle cx="157.0" cy="95.5" r="27" fill="#dae9df"/>
+<text x="157.0" y="104.5" fill="#136358" font-size="26" text-anchor="middle" font-weight="650">猪</text>
+<path d="M476 35 L476 447" stroke="#cfcfc1" stroke-width="1.2" fill="none"/>
+<text x="515" y="76" fill="#183d39" font-size="33" text-anchor="start" font-weight="650">从狗出发</text>
+<text x="515" y="119" fill="#465f5b" font-size="22" text-anchor="start" font-weight="500">三次都从原点顺时针走</text>
+<text x="514" y="203" fill="#465f5b" font-size="24" text-anchor="start" font-weight="500">走 4 格</text>
+<path d="M599 195 L633 195" stroke="#136358" stroke-width="2" fill="none"/>
+<circle cx="658" cy="195" r="24" fill="#136358"/>
+<text x="658" y="203" fill="white" font-size="24" text-anchor="middle" font-weight="650">虎</text>
+<text x="697" y="203" fill="#136358" font-size="23" text-anchor="start" font-weight="600">寅申巳亥</text>
+<text x="514" y="279" fill="#465f5b" font-size="24" text-anchor="start" font-weight="500">走 8 格</text>
+<path d="M599 271 L633 271" stroke="#2b6581" stroke-width="2" fill="none"/>
+<circle cx="658" cy="271" r="24" fill="#2b6581"/>
+<text x="658" y="279" fill="white" font-size="24" text-anchor="middle" font-weight="650">马</text>
+<text x="697" y="279" fill="#2b6581" font-size="23" text-anchor="start" font-weight="600">子午卯酉</text>
+<text x="514" y="355" fill="#465f5b" font-size="24" text-anchor="start" font-weight="500">走 6 格</text>
+<path d="M599 347 L633 347" stroke="#a14b2d" stroke-width="2" fill="none"/>
+<circle cx="658" cy="347" r="24" fill="#a14b2d"/>
+<text x="658" y="355" fill="white" font-size="24" text-anchor="middle" font-weight="650">龙</text>
+<text x="697" y="355" fill="#a14b2d" font-size="23" text-anchor="start" font-weight="600">辰戌丑未</text>
+<path d="M514 401 L795 401" stroke="#cfcfc1" stroke-width="1.2" fill="none"/>
+<text x="514" y="435" fill="#183d39" font-size="22" text-anchor="start" font-weight="500">每种颜色都落到一次</text>
+</g></svg>
