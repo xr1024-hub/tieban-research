@@ -4,6 +4,11 @@
 
 **作者 xr1024-hub** · 第四版 · [在线试一题 ↗][puzzle] · [署名、AI 参与说明与授权](#署名与授权) · [DOI][archive]
 
+[![独立补充篇《研究线索与未解之谜》，检索八十轮研究手记](assets/trails.svg)][trails]
+
+**[独立补充篇 · 80 轮研究手记][trails]** · [文字版](TRAILS.md) · [按轮次查找](TRAILS.md#rounds)
+
+[trails]: https://xr1024-hub.github.io/tieban-research/trails.html
 [reader]: https://xr1024-hub.github.io/tieban-research/
 [puzzle]: https://xr1024-hub.github.io/tieban-research/#先猜一个号码
 [issues]: https://github.com/xr1024-hub/tieban-research/issues
@@ -29,13 +34,13 @@
 
 我找来论坛旧帖、书里的算例和视频里一闪而过的表格，和 AI 一起把能看清的步骤写成程序。有时只改一个数字，看看后面的结果跟着变了多少。有时为了一处疑字，要把三份读本并排摊开，从头对到尾。
 
-围绕一个问题，从查原文到动手验算，再把结果记下来，算一轮。这样的查证，我们前后做了八十轮。
+围绕一个问题，从查原文到动手验算，再把结果记下来，算一轮。这样的查证，我们前后做了八十轮。每一轮查到了什么、在哪里绕了弯路，都记在[《研究线索与未解之谜》](TRAILS.md)里。
 
 如果你也喜欢解谜，先从一对父母的生肖猜起。第一题只用加法。
 
 [动手解第一题](#先猜一个号码) · [读旧帖里的 96](#十六句批文里的-96) · [看程序怎么复算](#在本地复算) · [查版本与出处](#版本与出处) · [读外壳猜想](#我的外壳猜想) · [读最后两卦](#十六分五十秒)
 
-想自己转一转生肖盘？[打开交互版][reader]，可以试查父母生肖、转盘和检索出处。离线阅读时，选 **Code → Download ZIP**，解压后用浏览器打开 `docs/index.html`。
+想自己转一转生肖盘？[打开交互版][reader]，可以试查父母生肖、转盘和检索出处。离线阅读时，选 **Code → Download ZIP**，解压后用浏览器打开 `docs/index.html`，也可以直接打开补充篇 `docs/trails.html`。
 
 ## 先猜一个号码
 
